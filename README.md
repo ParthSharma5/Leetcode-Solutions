@@ -53,6 +53,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [2409-count-days-spent-together](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -206,4 +207,8 @@
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ParthSharma5/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
